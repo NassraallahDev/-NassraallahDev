@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Nassro
+# Hi there 👋, I'm Nassro Passionate Full Stack Developer
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;Laravel+%7C+React+Developer;Building+Fast+and+Modern+Web+Applications;Clean+Code+and+Creative+Solutions;Always+Learning+and+Growing" />
@@ -7,8 +7,9 @@
 ---
 
 ## 🚀 About Me
+<img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
 
-💻 Full Stack Developer from Morocco 🇲🇦
+💻 Full Stack Developer passionate about Web Development and Cybersecurity.
 
 🎓 Specialized Technician in Digital Development (OFPPT)
 
@@ -21,7 +22,7 @@
 
 🎯 Goal:
 
-Become a Software Engineer and Cybersecurity Expert.
+Become a Software Engineer specializing in Web Development and Cybersecurity.
 
 ---
 
@@ -30,42 +31,54 @@ Become a Software Engineer and Cybersecurity Expert.
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,redux" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,redux" />
 </p>
 
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express" />
+<img src="https://skillicons.dev/icons?i=php,laravel,express" />  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="55" />
+
 </p>
 
 ### Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="55" />
+
+  <img src="https://skillicons.dev/icons?i=mongodb" />
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,figma" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="60" />          <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,figma,kubernetes,powershell,wordpress" />   
 </p>
 
----
+### Programming Languages
 
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<p>
+<img src="https://skillicons.dev/icons?i=c,javascript,php" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="50" />
 
 </p>
 
+### Methodologies & Design
+<ul>
+    <li>Agile</li>
+    <li>UML</li>
+    <li>MVC</li>
+</ul>
+
+### Learning:
+<ul>
+    <li><img src="https://skillicons.dev/icons?i=kali" /></li>
+    <li>Burb Suite</li>
+    <li>Nmap</li>
+    <li>Wireshark</li>
+</ul>
 ---
+
+
 
 ## 🔥 GitHub Streak
 
@@ -104,10 +117,10 @@ AI-powered traffic system for:
 
 ### 📌 Full Stack Projects
 
-- Laravel CRUD
+- Laravel CRUD Application
 - React Dashboard
-- REST API
-- Authentication System
+- RESTful API with Laravel
+- User Authentication System
 
 ---
 
@@ -125,12 +138,11 @@ src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=toky
 ## 📚 Currently Learning
 
 - Advanced Laravel
-- React Ecosystem
+- React 
 - Docker
-- Kubernetes
-- AWS
+- Cybersecurity Fundamentals
 - Ethical Hacking
-- Penetration Testing
+
 
 ---
 
@@ -138,15 +150,15 @@ src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=toky
 
 <p>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/NassraallahDev">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINK">
+<a href="#">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)(mailto:devnassro@gmail.com)">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
@@ -162,6 +174,12 @@ src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=toky
 
 ## ⚡ Fun Fact
 
-> "First, solve the problem. Then, write the code."
+> "Code. Learn. Build. Repeat."
 
 ⭐ Don't forget to star my repositories if you like them!
+
+
+
+
+
+
